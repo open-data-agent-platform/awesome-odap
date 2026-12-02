@@ -231,6 +231,7 @@ traces, metrics, and logs.
 and documentation.
 - [Soda](https://www.soda.io/) - Data quality monitoring and testing.
 - [OpenLineage](https://openlineage.io/) - Open standard for data lineage.
+- [McpStamp Check](https://github.com/theluckystrike/mcpstamp-check) - Read-only compliance and readiness auditor for remote Model Context Protocol (MCP) servers. Evaluates Streamable HTTP handshake negotiation, tool schema metadata, and endpoint headers across Claude, ChatGPT, Gemini, and MCP Registry checks via a public hosted endpoint (`https://mcp.zovo.one/stamp/mcp`).
 
 ## Reference Products and Implementations
 
