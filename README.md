@@ -46,7 +46,7 @@ See the [November 2026 ecosystem review](docs/ecosystem-review-2026-11.md)
 for official sources and historical claims requiring reassessment. Existing
 Landscape scores remain dated assessments pending individual review, tracked in
 [reassessment issue #10](https://github.com/open-data-agent-platform/awesome-odap/issues/10).
-See [this documentation update's sources and boundaries](docs/update-notes-2026-11.md).
+See the [November update's sources and boundaries](docs/update-notes-2026-11.md).
 
 ## Adoption
 
@@ -258,6 +258,13 @@ The [July 2026 v0.1.0 clause mapping](https://github.com/open-data-agent-platfor
 is historical, not a certification or a reassessment of the preview. The hosted
 preview does not by itself configure OAuth, enroll administrators or authorize
 warehouse queries. See the release's explicit limitations.
+
+The [public integration evidence index](docs/integration-evidence-2026-12.md)
+links commit-pinned, ODAP-maintained checks for Ossie converters,
+DataHub/OpenLineage conversion and Python evidence tools including LlamaIndex.
+These are bounded local checks, including a known DataHub evidence-retention
+gap, not complete integrations, upstream endorsements or independent acceptance.
+They are separate from the published Gateway release scope.
 
 ### Affiliation Disclosure
 
