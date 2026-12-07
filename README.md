@@ -175,6 +175,7 @@ effective tenant authorization, audit completeness or budget enforcement.
 
 - [A2A Protocol](https://a2a-protocol.org/) - An open protocol for communication
   and collaboration between agents built on different frameworks.
+- [EU C&I BESS Grid MCP](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs) - Read-only Streamable HTTP MCP and OpenAPI service exposing European commercial battery storage grid connection codes and sizing limits.
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) - An open
   protocol connecting AI applications to external tools and data sources.
 - [NVIDIA AI Factory Operations Agent](https://github.com/NVIDIA/AI-Factory-Operations-Agent) -
