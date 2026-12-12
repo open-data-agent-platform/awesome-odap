@@ -283,6 +283,9 @@ traces, metrics, and logs.
   separate from the GX Cloud service transition announced in May 2026.
 - [Soda](https://www.soda.io/) - Data quality monitoring and testing.
 - [OpenLineage](https://openlineage.io/) - Open standard for data lineage.
+- [Speakeasy MCP Gateway](https://www.speakeasy.com/docs/ai-control-plane/mcp-gateway) -
+  Commercial MCP gateway with documented identity-based access controls,
+  policy enforcement and tool-call logging for traffic routed through it.
 
 ## Evaluation and Document Provenance
 
