@@ -48,6 +48,11 @@ Landscape scores remain dated assessments pending individual review, tracked in
 [reassessment issue #10](https://github.com/open-data-agent-platform/awesome-odap/issues/10).
 See the [November update's sources and boundaries](docs/update-notes-2026-11.md).
 
+The [December 2026 ecosystem review](docs/ecosystem-review-2026-12.md)
+records sources checked through **2026-12-12**, including project status,
+commercial-edition boundaries and feature-specific preview labels. It is a
+documentation review, not a product test, score update or integration claim.
+
 ## Adoption
 
 - **CloudSystem Association** — adopted the Five Musts & Scoring Rubric v1.0
@@ -118,6 +123,19 @@ Open data / warehouses / lakehouse tables / APIs
 Answer + table + chart + confidence + audit trail
 ```
 
+## Ecosystem Navigation
+
+These are browsing categories within the existing architecture, not new ODAP
+requirements. Open-source projects, commercial services and draft specifications
+are identified separately; inclusion does not imply compatibility with Gateway.
+
+- [Context lifecycle](#metadata-catalog-and-semantic-context): definitions,
+  curation, review and reuse of business context.
+- [Agent identity and tool governance](#agent-protocols-and-governed-runtimes):
+  protocols, runtime services and policy enforcement boundaries.
+- [Evaluation and document provenance](#evaluation-and-document-provenance):
+  parsing, evidence, traces and repeatable checks.
+
 ## Open Table Formats
 
 - [Apache Iceberg](https://iceberg.apache.org/) - Open table format for large
@@ -146,6 +164,9 @@ workloads.
 - [Apache Ossie (incubating)](https://github.com/apache/ossie) - Formerly Open
   Semantic Interchange (OSI); an Apache-2.0 specification for exchanging semantic
   models across analytics, AI and BI tools using JSON and YAML.
+- [AWS Context](https://aws.amazon.com/data/context) - Commercial managed
+  business-context graph and MCP service; GA with selected ontology, learning
+  and connector features still in preview.
 - [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) - Open-source
   framework for semantic context and ontology generation; a potential source
   of candidates for the [proposed approval workflow](docs/auto-ontology-integration.md).
@@ -156,14 +177,17 @@ workloads.
 
 These entries describe capabilities, not ODAP conformance or certification.
 
-- [OpenMetadata](https://open-metadata.org/) - Open source context layer for
-metadata, business semantics, lineage, collaboration, and AI agent context.
+- [OpenMetadata](https://open-metadata.org/) - Open-source metadata, semantic
+  context and lineage platform; [Collate](https://www.getcollate.io/) is a separate
+  commercial offering with additional ontology, approval and governance features.
 - [DataHub](https://datahubproject.io/) - Open source metadata platform for data
-discovery, observability, and governance.
+  discovery, observability, and governance; DataHub Cloud features have separate
+  availability and commercial terms.
 - [dbt Semantic Layer](https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl)
-  - Semantic layer for defining and querying business metrics in dbt.
-- [Cube](https://cube.dev/) - Semantic layer and agentic analytics platform for
-governed metrics and embedded analytics.
+  - Managed semantic service for business metrics, distinct from the MetricFlow
+  engine below.
+- [Cube](https://cube.dev/) - Semantic layer for metrics and analytics;
+  Apache-2.0 Cube Core and commercial Cube Cloud have different feature sets.
 - [MetricFlow](https://github.com/dbt-labs/metricflow) - Semantic layer query
 engine used by dbt Labs.
 
@@ -175,6 +199,9 @@ effective tenant authorization, audit completeness or budget enforcement.
 
 - [A2A Protocol](https://a2a-protocol.org/) - An open protocol for communication
   and collaboration between agents built on different frameworks.
+- [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) -
+  Commercial managed agent services, including runtime, identity and tool access;
+  availability and permissions must be checked for each component.
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) - An open
   protocol connecting AI applications to external tools and data sources.
 - [NVIDIA AI Factory Operations Agent](https://github.com/NVIDIA/AI-Factory-Operations-Agent) -
@@ -183,16 +210,20 @@ effective tenant authorization, audit completeness or budget enforcement.
 
 ## Agent Orchestration and AI Frameworks
 
-- [LangGraph](https://www.langchain.com/langgraph) - Agent orchestration
-framework for reliable, controllable, stateful agents.
+- [AutoGen](https://github.com/microsoft/autogen) - Historical multi-agent
+  framework; the repository was archived on 2026-11-20 and is read-only.
 - [CrewAI](https://crewai.com/) - Platform and framework for building,
 deploying, governing, and optimizing multi-agent workflows.
-- [LlamaIndex](https://www.llamaindex.ai/) - Framework for connecting LLM
-applications and agents to enterprise data.
 - [DSPy](https://github.com/stanfordnlp/dspy) - Framework for programming and
 optimizing language model pipelines.
-- [AutoGen](https://github.com/microsoft/autogen) - Framework for multi-agent AI
-applications.
+- [LangGraph](https://www.langchain.com/langgraph) - Open-source orchestration
+  for stateful agents; LangSmith is a separate platform with commercial services.
+- [LlamaIndex](https://www.llamaindex.ai/) - Framework for connecting LLM
+  applications and agents to enterprise data; hosted parsing and cloud services
+  have separate terms.
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) -
+  MIT-licensed framework for agents and workflows; maturity varies by language
+  package and integration.
 
 ## Vector Memory and Retrieval
 
@@ -206,20 +237,30 @@ vector search.
 
 ## Natural-Language Analytics and GenBI
 
-- [Wren AI](https://www.getwren.ai/) - Open-source agentic GenBI platform with
-text-to-SQL, governed execution, semantic modeling, connectors, and memory.
+- [BigQuery Conversational Analytics](https://cloud.google.com/blog/products/data-analytics/conversational-analytics-in-bigquery-now-ga)
+  - Commercial Google Cloud data-agent service for natural-language analytics;
+  distinct from Looker and from previews for other database products.
 - [Databricks Genie Agents](https://www.databricks.com/product/genie/agents) -
 Conversational analytics agents for business users on the Databricks
 platform.
 - [Looker Conversational Analytics](https://docs.cloud.google.com/looker/docs/conversational-analytics-overview)
   - Natural-language analytics experience in Looker.
-- [Tableau Next](https://www.tableau.com/products/tableau-next) - Agentic
-analytics and AI-powered data experience from Tableau.
+- [Microsoft Fabric data agents](https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new)
+  - Commercial analytics agents and MCP capabilities within Fabric; not the
+  same product or license as Microsoft Agent Framework.
+- [MindsHub](https://github.com/mindsdb/mindshub) - Agent workspace from MindsDB;
+  the top-level repository is MIT-licensed, with component-specific licenses.
 - [Snowflake Cortex AI](https://www.snowflake.com/en/product/features/cortex/)
   - AI features inside Snowflake for natural language, analytical, and
 enterprise AI workflows.
-- [MindsHub / MindsDB](https://mindshub.ai/) - Open-source AI agents and
-workspace patterns for working across connected apps and data.
+- [Starburst AIDA](https://www.starburst.io/blog/starburst-aida-shared-context-layer-governed-answers/)
+  - Commercial agentic analytics using Starburst Context Studio and data access
+  policies; these are not features of the open-source Trino project.
+- [Tableau Next](https://www.tableau.com/products/tableau-next) - Commercial
+  agentic analytics and semantic modeling, with feature-specific availability.
+- [Wren AI](https://www.getwren.ai/) - Open-source GenBI project and separate
+  commercial cloud offering for semantic modeling and natural-language analytics;
+  cloud release features should not be attributed automatically to the OSS edition.
 
 ## Governance, Observability, and Quality
 
@@ -227,10 +268,29 @@ workspace patterns for working across connected apps and data.
 traces, metrics, and logs.
 - [Prometheus](https://prometheus.io/) - Monitoring and alerting toolkit.
 - [Grafana](https://grafana.com/) - Observability dashboards and visualization.
-- [Great Expectations](https://greatexpectations.io/) - Data quality validation
-and documentation.
+- [Great Expectations (GX Core)](https://github.com/fivetran/great_expectations) -
+  Open-source data quality validation and documentation, now hosted under Fivetran;
+  separate from the GX Cloud service transition announced in May 2026.
 - [Soda](https://www.soda.io/) - Data quality monitoring and testing.
 - [OpenLineage](https://openlineage.io/) - Open standard for data lineage.
+
+## Evaluation and Document Provenance
+
+Adjacent resources for testing and tracing data-agent workflows, not ODAP
+certification. Model-judge scores and parsing benchmarks do not establish
+authorization, correct business semantics or complete evidence retention.
+
+- [Docling](https://github.com/docling-project/docling) - MIT-licensed document
+  conversion toolkit for structured extraction; model assets have their own
+  licenses and lineage requires additional instrumentation.
+- [Document Parsing Protocol](https://www.llamaindex.ai/blog/introducing-the-document-parsing-protocol)
+  - LlamaIndex's draft v0.1 conventions for structure and citation-preserving
+  parsing; a proposal, not a ratified interoperability standard.
+- [Langfuse](https://langfuse.com/) - Open-source and hosted tooling for agent
+  traces, prompt management and evaluation; deployment and feature terms differ.
+- [OpenLineage document pipelines](https://openlineage.io/blog/docling-pipelines/)
+  - Community discussion of tracing extraction, chunking and embedding steps;
+  not evidence of a complete ODAP integration.
 
 ## Reference Products and Implementations
 
@@ -247,11 +307,10 @@ and documentation.
   arbitrary SQL support, a hosted PostgreSQL query service or independent acceptance.
   Monetary cost remains unpriced and real pilot acceptance remains open.
 
-- [Wren AI](https://www.getwren.ai/) - A strong adjacent open-source GenBI
-implementation with context, semantic modeling, policies, memory, and
-governed text-to-SQL.
+- [Wren AI](https://www.getwren.ai/) - Adjacent GenBI implementation;
+  distinguish its open-source project from commercial cloud capabilities.
 - [Databricks Genie Agents](https://www.databricks.com/product/genie/agents) -
-A major commercial implementation of conversational analytics in a lakehouse
+  Commercial implementation of conversational analytics in a lakehouse
 environment.
 
 The [July 2026 v0.1.0 clause mapping](https://github.com/open-data-agent-platform/odap-gateway/blob/af57728ffbe96f67dcf5341582b8ac04307cba54/ODAP_CLAUSE_MAPPING.md)
