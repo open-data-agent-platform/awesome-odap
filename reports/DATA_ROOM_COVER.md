@@ -3,6 +3,19 @@
 This file identifies the primary front-door documents for an ODAP diligence or
 category-review data room.
 
+## Historical Material, Not Current Acceptance
+
+The documents below are **July 2026 historical publications**: Whitepaper v1.0
+and Landscape v1.2. Keep their dates and versions visible in diligence materials;
+do not present their scores as current product validation, independent
+certification or Gateway production acceptance. Original files remain unchanged.
+
+Supplement them with the [December evidence review](../docs/ecosystem-review-2026-12.md),
+[reassessment register](../docs/reassessment-2026-12.md) and
+[blank assessment record](../docs/assessment-record-template.md).
+[Rubric v2.0-draft.1](../docs/rubric-v2.0-draft.md) is **not adopted**;
+an unfilled record is not evidence or a sign-off.
+
 ## Primary Cover Document
 
 - [ODAP Whitepaper v1.0 English PDF](ODAP_Whitepaper_v1.0_English.pdf)

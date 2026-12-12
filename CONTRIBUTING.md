@@ -53,10 +53,22 @@ or infer upstream endorsement from a local test. The existing v1.0 challenge
 process remains available; its 14-day response commitment is not automatic
 approval or a completed independent review.
 
-Run the synthetic scoring and documentation checks with Node.js 20 or later:
+Run all repository checks with Node.js 22 or later:
 
 ```sh
-node --test tests/rubric-v2.test.mjs tests/rubric-docs.test.mjs
+npm ci --ignore-scripts
+npm run check
 git diff --check
 ```
 
+The [Repository checks workflow](.github/workflows/checks.yml) runs on pull
+requests and pushes to `main`, with read-only permissions and no publishing or
+deployment step. It runs the synthetic rubric tests, historical-content hashes,
+and Markdown/HTML local file and heading-link checks. External URLs are checked
+for syntax only, not fetched; availability, product claims and licenses still
+need human source review. Passing CI is not evidence of normative adoption,
+vendor conformance or independent acceptance. The workflow is not a branch
+protection rule or a substitute for maintainer review.
+
+The original dependency-free rubric checks remain available as
+`node --test tests/rubric-v2.test.mjs tests/rubric-docs.test.mjs`.

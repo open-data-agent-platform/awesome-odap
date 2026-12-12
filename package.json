@@ -1,0 +1,16 @@
+{
+  "name": "awesome-odap-checks",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "check:links": "node tools/check-links.mjs",
+    "check": "npm test && npm run check:links"
+  },
+  "devDependencies": {
+    "github-slugger": "2.0.0",
+    "marked": "17.0.5",
+    "parse5": "7.3.0"
+  }
+}

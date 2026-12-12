@@ -1,11 +1,15 @@
 ---
 title: "What Is an Open Data Agent Platform?"
 published: false
-description: "A practical definition of ODAP: natural-language analytics over open data with semantic governance, multi-agent SQL, memory, and observability."
+description: "A practical definition of ODAP: natural-language analytics over open data with semantic governance, agentic SQL, and observability."
 tags: ai, dataengineering, analytics, opensource
 ---
 
 # What Is an Open Data Agent Platform?
+
+> Repository draft, editorially updated 2026-12-12; not a publication receipt.
+> Follow the [current category definition](../docs/definition.md). Persistent
+> memory is optional; [Rubric v2.0-draft.1](../docs/rubric-v2.0-draft.md) is not adopted.
 
 The term **Open Data Agent Platform** describes an emerging category of data
 software: platforms that let people and AI agents ask questions over open and
@@ -22,7 +26,7 @@ An Open Data Agent Platform is a system that combines:
 - open data access
 - semantic definitions
 - multi-agent SQL generation
-- persistent organizational memory
+- optional persistent organizational memory
 - governance and observability
 
 The goal is simple: make business data conversational without turning the data
@@ -63,11 +67,12 @@ One agent plans the task. Another generates SQL. Another validates syntax,
 cost, and permissions. Another repairs failed execution. The important point is
 not the number of agents, but the separation of responsibilities.
 
-### 4. Persistent Memory
+### 4. Persistent Memory (Optional)
 
 The system remembers corrections, feedback, approved query patterns, and
 company-specific language. That memory should improve future answers without
-silently changing governed definitions.
+silently changing governed definitions. This is an architecture enhancement,
+not an entry criterion; apply retention and access controls when it is used.
 
 ### 5. Governance and Observability
 
@@ -123,5 +128,5 @@ If yes, it belongs in the ODAP conversation.
 
 ## Further Reading
 
-- Awesome ODAP: https://github.com/bestchatgpt8/awesome-odap
+- Awesome ODAP: https://github.com/open-data-agent-platform/awesome-odap
 - Open Data Agent Platform: https://googlesql.com/

@@ -1,10 +1,15 @@
 # Open Data Agent Platform: The Missing Category Between Text-to-SQL and BI
 
+> Repository draft, editorially updated 2026-12-12; not a publication receipt.
+> Follow the [current category definition](../docs/definition.md). Persistent
+> memory is optional; [Rubric v2.0-draft.1](../docs/rubric-v2.0-draft.md) is not adopted.
+
 ## TL;DR
 
 An **Open Data Agent Platform (ODAP)** is a governed layer where humans and AI
 agents can ask questions over open data, generate SQL, validate execution,
-reuse semantic definitions, remember corrections, and leave an audit trail.
+reuse semantic definitions and leave an audit trail. Retaining corrections
+across sessions is an optional, governed enhancement.
 
 It is the missing category between text-to-SQL demos and enterprise BI systems.
 
@@ -65,10 +70,11 @@ into roles:
 - repair agent
 - answer explainer
 
-### 4. Memory
+### 4. Memory (Optional)
 
-Every correction is training signal. If a user fixes a join, changes a metric,
-or rejects an answer, the system should remember that pattern.
+Corrections can inform future answers when retention is appropriate and
+authorized. Review proposed changes before reusing them; memory must not
+silently replace governed definitions and is not an entry criterion.
 
 ### 5. Governance
 
@@ -106,7 +112,7 @@ Here is the simple test:
 1. Can it connect to open and enterprise data?
 2. Can it use governed semantics?
 3. Can it generate and validate SQL?
-4. Can it remember corrections?
+4. Can it control cost before execution?
 5. Can it enforce permissions and audit the result?
 6. Can it explain why the answer should be trusted?
 
@@ -117,12 +123,12 @@ If yes, it is probably part of the ODAP category.
 AI agents are going to query data. That is unavoidable.
 
 The question is whether they will do it through brittle prompts and hidden
-credentials, or through a governed platform with semantics, memory, validation,
+credentials, or through a governed platform with semantics, validation,
 and observability.
 
 Open Data Agent Platform is the name for the second path.
 
 ## Further Reading
 
-- Awesome ODAP: https://github.com/bestchatgpt8/awesome-odap
+- Awesome ODAP: https://github.com/open-data-agent-platform/awesome-odap
 - Open Data Agent Platform: https://googlesql.com/

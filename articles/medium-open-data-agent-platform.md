@@ -1,5 +1,9 @@
 # Open Data Agent Platform: A Definition for the AI Data Stack
 
+> Repository draft, editorially updated 2026-12-12; not a publication receipt.
+> Follow the [current category definition](../docs/definition.md). Persistent
+> memory is optional; [Rubric v2.0-draft.1](../docs/rubric-v2.0-draft.md) is not adopted.
+
 Business users do not want to learn table names. Data engineers do not want AI
 systems inventing metrics. Analysts do not want to debug unreviewed SQL written
 by a chatbot. Executives do not want three departments to get three different
@@ -13,7 +17,7 @@ emerging.
 An **Open Data Agent Platform (ODAP)** is a governed data platform that lets
 humans and AI agents ask questions over open and enterprise data using natural
 language, while preserving semantic definitions, SQL validation, access control,
-lineage, cost awareness, memory, and auditability.
+lineage, cost awareness, and auditability. Persistent memory is optional.
 
 The phrase matters because "chat with data" is too vague. The real enterprise
 problem is not conversation. The real problem is governed execution.
@@ -44,7 +48,7 @@ For data, that means the system should be able to:
 - execute safely
 - repair failures
 - explain the answer
-- remember corrections for future use
+- optionally retain reviewed corrections for future use
 
 That is a very different design from a single text-to-SQL model.
 
@@ -85,10 +89,11 @@ often a political agreement.
 A serious ODAP separates planning, generation, validation, repair, and review.
 This makes the workflow observable and easier to improve.
 
-### Persistent Memory
+### Persistent Memory (Optional)
 
-The platform should learn from corrections, query history, feedback scores,
-approved patterns, and company-specific language.
+A platform may retain corrections, query history, feedback scores, approved
+patterns and company-specific language under retention, review and access
+controls. This enhancement is not an ODAP entry criterion.
 
 ### Governance and Observability
 
@@ -124,7 +129,7 @@ can name its neighbors and competitors.
 
 If a platform can let a business user ask a question in natural language, route
 that question through governed semantics, generate and validate SQL, execute
-safely over open data, remember corrections, and produce an auditable answer,
+safely over open data, and produce an auditable answer,
 then it belongs in the Open Data Agent Platform category.
 
 If it only generates SQL, it is a feature.
@@ -133,5 +138,5 @@ If it governs the full path from question to trusted answer, it is a platform.
 
 ## Links
 
-- Awesome ODAP: https://github.com/bestchatgpt8/awesome-odap
+- Awesome ODAP: https://github.com/open-data-agent-platform/awesome-odap
 - Open Data Agent Platform: https://googlesql.com/

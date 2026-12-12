@@ -8,8 +8,9 @@ people and software agents ask questions over open and enterprise data using
 natural language, while still preserving semantic definitions, SQL review,
 access control, lineage, cost awareness, and auditability.
 
-ODAP is not a single product. It is a category that combines open data access,
-semantic context, agentic SQL generation, persistent memory, and governance.
+ODAP is not a single product. It combines open data access, semantic context,
+agentic SQL generation and governance. Persistent memory is an optional
+architecture enhancement, not a category requirement.
 
 > **Normative principles:** the category's founding principles — the
 > **Five Musts** (Open, Semantic, Governed, Auditable, Cost-controlled) — are
@@ -18,8 +19,15 @@ semantic context, agentic SQL generation, persistent memory, and governance.
 > Maintainer-affiliated reference implementation: [ODAP Gateway](https://github.com/open-data-agent-platform/odap-gateway)
 > (Apache-2.0; preview, not a declaration of production readiness or independent acceptance).
 <p align="center">
-  <img src="ODAP-Landscape-2026-v1.2.png" alt="ODAP Reference Architecture — the five layers and Five Musts of the Open Data Agent Platform" width="820">
+  <img src="ODAP-Landscape-2026-v1.2.png" alt="Historical ODAP Landscape v1.2, July 2026 snapshot" width="820">
 </p>
+
+**Historical snapshot:** the image above and the reports below retain their
+July 2026 assessments; they are not current rankings or certifications.
+See the [December evidence review](docs/ecosystem-review-2026-12.md),
+[reassessment register](docs/reassessment-2026-12.md) and
+[Rubric v2.0-draft.1](docs/rubric-v2.0-draft.md), which is **not adopted**.
+
 ## Professional Reports
 
 - [ODAP Technical Reference v0.1](https://github.com/open-data-agent-platform/awesome-odap/blob/main/docs/ODAP-Technical-Reference-v0.1-EN.md)
@@ -79,7 +87,9 @@ The category rests on two complementary artifacts:
 - **The Five Layers** (reference architecture) — *how a platform implements
   those principles in practice*, described below.
 
-An ODAP should usually include five layers:
+The reference architecture groups capabilities into five layers. This is an
+illustrative organization, not five additional qualification requirements;
+persistent memory is optional:
 
 1. **Universal Data Gateway** - connects warehouses, databases, object storage,
 and open table formats.
@@ -87,7 +97,7 @@ and open table formats.
 entities, policies, and physical schemas.
 3. **Multi-Agent SQL Engine** - plans, generates, validates, repairs, and
 explains SQL or analytical workflows.
-4. **Persistent Memory** - learns from user corrections, query history,
+4. **Persistent Memory (optional)** - learns from user corrections, query history,
 preferred definitions, and organizational context.
 5. **Governance & Observability** - provides audit logs, access controls, cost
 controls, quality scoring, sandboxing, and lineage.
@@ -114,7 +124,7 @@ User or Agent
     |
 Natural-language request
     |
-Semantic context + policy + memory
+Semantic context + policy + optional memory
     |
 Planner agent -> SQL generator -> validator -> executor -> reviewer
     |
