@@ -335,7 +335,16 @@ conformance assessments or endorsements of the other listed projects.
 
 ## Evaluation Checklist
 
-Full scoring standard with 1/3/5 anchors: [ODAP Scoring Rubric v1.0](RUBRIC.md)
+Published scoring baseline: [ODAP Scoring Rubric v1.0](RUBRIC.md), retained with
+an editorial notice about averaging and rounding limitations. Neither a score
+nor inclusion in this list is a production-readiness certificate.
+
+The [v2.0-draft.1 revision candidate](docs/rubric-v2.0-draft.md) separates critical
+control gates from maturity scores, adds explicit unassessed states and preserves
+the Five Musts. It is **not adopted** and changes no historical scores.
+See the [assessment record template](docs/assessment-record-template.md),
+[dated reassessment register](docs/reassessment-2026-12.md) and
+[executable arithmetic examples](tests/rubric-v2.test.mjs).
 
 Use this checklist to evaluate whether a product belongs in the ODAP category.
 Questions are grouped by the Five Musts:

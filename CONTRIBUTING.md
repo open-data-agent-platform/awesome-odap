@@ -39,3 +39,24 @@ one ODAP layer:
 - Duplicate entries.
 - Products unrelated to data, analytics, agents, semantics, or governance.
 
+## Assessment and Normative Changes
+
+Keep ecosystem-list edits separate from score changes and normative adoption.
+Use the [assessment record template](docs/assessment-record-template.md) for
+clause-level evidence and disclose authorship, review scope and conflicts.
+Unknown or unavailable evidence is not proof that a capability is absent.
+
+[Rubric v2.0-draft.1](docs/rubric-v2.0-draft.md) is open for review, not an adopted
+standard. Publishing or merging draft documentation is not adoption. Do not
+rewrite historical scores, claim certification, assign reviewers without consent
+or infer upstream endorsement from a local test. The existing v1.0 challenge
+process remains available; its 14-day response commitment is not automatic
+approval or a completed independent review.
+
+Run the synthetic scoring and documentation checks with Node.js 20 or later:
+
+```sh
+node --test tests/rubric-v2.test.mjs tests/rubric-docs.test.mjs
+git diff --check
+```
+

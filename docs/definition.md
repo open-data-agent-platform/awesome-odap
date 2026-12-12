@@ -5,7 +5,8 @@
 An **Open Data Agent Platform (ODAP)** is a governed AI data platform that lets
 humans and software agents query open and enterprise data using natural
 language, while preserving semantic definitions, SQL validation, access control,
-lineage, cost awareness, persistent memory, and auditability.
+lineage, cost awareness, and auditability. Persistent memory is an optional
+architecture enhancement, not an additional entry criterion.
 
 ## One-Sentence Plain English Definition
 
@@ -25,9 +26,10 @@ metric consistency, policy enforcement, or operational observability.
 ODAP overlaps with BI, GenBI, data catalogs, semantic layers, and text-to-SQL,
 but it is broader than any one of them.
 
-- It is broader than BI because agents can act, remember, and call tools.
+- It is broader than BI because agents can execute governed analytical workflows
+  and call tools; retaining reviewed context across sessions is optional.
 - It is broader than text-to-SQL because it includes semantics, validation,
-  memory, and governance.
+  and governance rather than generation alone.
 - It is broader than a semantic layer because it includes execution and
   observability.
 - It is broader than a data catalog because it turns context into action.
@@ -42,6 +44,14 @@ but it is broader than any one of them.
 - Query validation, repair, and sandboxing
 - Permission and policy enforcement
 - Cost estimation and budget controls
-- Persistent memory from corrections and feedback
 - Audit logs, lineage, and answer evidence
+
+## Optional Architecture Enhancements
+
+- Persistent memory from corrections and feedback, with explicit retention,
+  provenance and review controls
+
+The [Five Musts](https://googlesql.com/odap/manifesto) remain the principles.
+The [v2.0-draft.1 assessment proposal](rubric-v2.0-draft.md) clarifies scope,
+evidence and critical controls but is not an adopted replacement for Rubric v1.0.
 

@@ -1,6 +1,19 @@
 # ODAP Scoring Rubric v1.0
 # ODAP 评分细则标准 v1.0
 
+> **2026-12-12 editorial notice:** The v1.0 text below is retained as the published
+> baseline for historical assessments. Its averaging/rounding rules can mask
+> missing critical controls and give a dimension 5 when a clause is only 3;
+> a total of 25 is not evidence of production readiness or independent certification.
+> See [known issues, migration and v2.0-draft.1](docs/rubric-v2.0-draft.md).
+> That proposal is not adopted, does not change existing scores and cannot be
+> applied retroactively without a separately reviewed assessment.
+>
+> **2026-12-12 编辑说明：** 下方 v1.0 原文作为历史评估的已发布基线保留。
+> 原有均值与取整规则可能掩盖关键控制缺失，也可能把含 3 分条款的维度记为 5 分；
+> 25 分不能证明生产就绪或独立认证。参见 [v2.0-draft.1 修订候选](docs/rubric-v2.0-draft.md)。
+> 候选尚未生效，不修改既有分数，也不得未经单独复核追溯套用。
+
 **Status:** Public standard · **Version:** 1.0 · **Date:** July 2026
 **Maintained by:** the Open Data Agent Platform community · github.com/open-data-agent-platform
 **Normative basis:** [The ODAP Manifesto — The Five Musts](https://googlesql.com/odap/manifesto)

@@ -1,0 +1,14 @@
+{
+  "baseCommit": "d0b975be23764073e6f0abb073c1a58bcda930a6",
+  "rubricV1Body": "c82c79c128ce3628493684532affb331db683fc3200483b69e0c84770c6070f5",
+  "historicalLandscapeSection": "ecdef6682ff671dab7e809f15604e2c558f1e3b827ee04f6452cb7a37a332655",
+  "files": {
+    "ODAP-Landscape-2026-v1.2.png": "d41a67f7b9468c830cd377a07550a2f147704b63bfa9fb36dbeccc1a511a95fa",
+    "reports/ODAP_Landscape_2026_Chinese_Report.pdf": "1ba35ecbac579c8613b8811d0bffa3c7a00bb7ceed746cd050967b27f1f704f6",
+    "reports/ODAP_Landscape_2026_English_Report.pdf": "85e6a3d9cc4836e9e6226380e72863a03a3b7f27a0ac050423b7dcba726505c2",
+    "reports/ODAP_Whitepaper_v1.0_Chinese.pdf": "f4ddc22a2bb9ca8d5beb21a9f798f9a1aa5b21ff8f1463946adff6c2b3e2f224",
+    "reports/ODAP_Whitepaper_v1.0_English.pdf": "1465bc3ad439686e6fee6eaa05d998acd0c65aacbbf90c5fcf3ca028e6b07131",
+    "docs/ODAP-Technical-Reference-v0.1-EN.md": "55058ae0294e598399761229e771fbf8963a64c8de3f7a2bb288f894d53c405b",
+    "docs/integration-evidence-2026-12.md": "3f368f8883d7a9b738af5ded95aa5750becfc35acd8eb472e57ef4ea17d9af9d"
+  }
+}
