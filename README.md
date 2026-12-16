@@ -244,6 +244,9 @@ search, RAG, and agent memory.
 similarity search.
 - [pgvector](https://github.com/pgvector/pgvector) - PostgreSQL extension for
 vector search.
+- [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) - MCP
+server that indexes Markdown notes and their wikilinks into one SQLite file
+as persistent graph memory for coding agents; MIT.
 
 ## Natural-Language Analytics and GenBI
 
