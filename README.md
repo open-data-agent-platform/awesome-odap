@@ -1,23 +1,23 @@
 # Awesome ODAP
 
-> A curated list of tools, standards, research, and product patterns around the
-> emerging Open Data Agent Platform category.
+> **ODAP — The Open Governance Protocol for Enterprise AI Agents.**
+>
+> **Any Agent. Any Data Platform. Verifiable Governance.**
+>
+> 任何智能体，任何数据平台，治理皆可验证。
 
-An **Open Data Agent Platform (ODAP)** is a governed AI data platform that lets
-people and software agents ask questions over open and enterprise data using
-natural language, while still preserving semantic definitions, SQL review,
-access control, lineage, cost awareness, and auditability.
+This is the [ODAP](https://googlesql.com/odap) ecosystem guide. Use it to find
+tools and research for three questions about an agent's work: **Which definition
+did it use? Who authorized the action? What evidence remains afterward?**
 
-ODAP is not a single product. It combines open data access, semantic context,
-agentic SQL generation and governance. Persistent memory is an optional
-architecture enhancement, not a category requirement.
+[Browse the ecosystem](#ecosystem-navigation) · [Compare capabilities](#evaluation-checklist) · [Read the Five Musts](https://googlesql.com/odap/manifesto)
 
-> **Normative principles:** the category's founding principles — the
-> **Five Musts** (Open, Semantic, Governed, Auditable, Cost-controlled) — are
-> defined in [The ODAP Manifesto](https://googlesql.com/odap/manifesto).
-> This repository is the neutral ecosystem map built around those principles.
-> Maintainer-affiliated reference implementation: [ODAP Gateway](https://github.com/open-data-agent-platform/odap-gateway)
-> (Apache-2.0; preview, not a declaration of production readiness or independent acceptance).
+The [ODAP Gateway](https://github.com/open-data-agent-platform/odap-gateway)
+is a maintainer-affiliated reference implementation in preview. Its
+[offline verifier](https://github.com/open-data-agent-platform/odap-gateway/blob/main/docs/EVIDENCE_VERIFIER.md)
+lets reviewers check exported evidence without running the Gateway. Inclusion in
+this list does not imply compatibility, certification or endorsement.
+
 <p align="center">
   <img src="ODAP-Landscape-2026-v1.2.png" alt="Historical ODAP Landscape v1.2, July 2026 snapshot" width="820">
 </p>
@@ -71,11 +71,14 @@ documentation review, not a product test, score update or integration claim.
 
 ## Why This List Exists
 
-There is no widely maintained encyclopedia entry for "Open Data Agent Platform"
-yet. This repository collects the ecosystem around the term in a neutral,
-vendor-aware way. Including adjacent and competing tools is intentional: a
-category becomes more useful when the landscape is mapped, not when one vendor
-pretends to be the only participant.
+Governance often spans several tools. A catalog can describe a metric, an
+agent can request it, and a query engine can record the result. This guide
+maps those roles across projects, including alternatives and competing tools.
+
+Earlier ODAP reports use **Open Data Agent Platform** for the category of
+systems that govern agent access to data. The [Five Musts](RUBRIC.md) remain
+the basis of those assessments. Persistent memory is an optional architecture
+enhancement, not a category requirement.
 
 ## Category Definition
 
