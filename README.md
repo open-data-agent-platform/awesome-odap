@@ -201,6 +201,8 @@ These entries describe capabilities, not ODAP conformance or certification.
   engine below.
 - [Cube](https://cube.dev/) - Semantic layer for metrics and analytics;
   Apache-2.0 Cube Core and commercial Cube Cloud have different feature sets.
+- [DOSI](https://dosi.datus.ai/) - Datus semantic engine that compiles metric
+  queries over Apache Ossie models into SQL and exposes them to agents via MCP.
 - [MetricFlow](https://github.com/dbt-labs/metricflow) - Semantic layer query
 engine used by dbt Labs.
 
