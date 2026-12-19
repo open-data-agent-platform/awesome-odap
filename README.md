@@ -294,6 +294,7 @@ traces, metrics, and logs.
 - [Speakeasy MCP Gateway](https://www.speakeasy.com/docs/ai-control-plane/mcp-gateway) -
   Commercial MCP gateway with documented identity-based access controls,
   policy enforcement and tool-call logging for traffic routed through it.
+- [Freight AI Governance Framework](https://github.com/stjmelliott/freight-ai-governance-framework) - Open-source MIT Node.js and Python 12-factor data-agent readiness and SQL governance evaluator (read-replica isolation, key normalization, PII redaction, EDI/GL reconciliation, and Tier 0-3 approval gates) with an interactive browser scorecard ([strongtoweronline.com](https://strongtoweronline.com/calculators/freight-ai-governance-scorecard)) maintained by [Strong Tower Consulting](https://strongtoweronline.com/ai-consulting).
 
 ## Evaluation and Document Provenance
 
