@@ -291,6 +291,11 @@ traces, metrics, and logs.
   separate from the GX Cloud service transition announced in May 2026.
 - [Soda](https://www.soda.io/) - Data quality monitoring and testing.
 - [OpenLineage](https://openlineage.io/) - Open standard for data lineage.
+- [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) -
+  MIT-licensed offline Python CLI and stdlib-only stdio MCP server for
+  symlink-safe SHA-256 release manifests, hash-chained evidence bundles with
+  optional Ed25519/SLH-DSA signatures, and exact decimal and multiset row
+  reconciliation.
 - [Speakeasy MCP Gateway](https://www.speakeasy.com/docs/ai-control-plane/mcp-gateway) -
   Commercial MCP gateway with documented identity-based access controls,
   policy enforcement and tool-call logging for traffic routed through it.
