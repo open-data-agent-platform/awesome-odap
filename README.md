@@ -243,6 +243,7 @@ optimizing language model pipelines.
 ## Vector Memory and Retrieval
 
 - [Qdrant](https://qdrant.tech/) - Vector database and similarity search engine.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Weaviate](https://weaviate.io/) - AI-native vector database for semantic
 search, RAG, and agent memory.
 - [Milvus](https://milvus.io/) - Open source vector database for scalable
