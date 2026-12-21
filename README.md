@@ -282,6 +282,7 @@ enterprise AI workflows.
 
 ## Governance, Observability, and Quality
 
+- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) - Open-source verifier and specification for reviewing the integrity of signed AI evidence archives.
 - [OpenTelemetry](https://opentelemetry.io/) - Open observability framework for
 traces, metrics, and logs.
 - [Prometheus](https://prometheus.io/) - Monitoring and alerting toolkit.
