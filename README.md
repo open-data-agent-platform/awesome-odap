@@ -282,6 +282,7 @@ enterprise AI workflows.
 
 ## Governance, Observability, and Quality
 
+- [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/) - Validates Australian Business Numbers by checksum and checks GST invoice arithmetic for agents validating business records.
 - [OpenTelemetry](https://opentelemetry.io/) - Open observability framework for
 traces, metrics, and logs.
 - [Prometheus](https://prometheus.io/) - Monitoring and alerting toolkit.
