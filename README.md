@@ -217,6 +217,12 @@ effective tenant authorization, audit completeness or budget enforcement.
 - [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) -
   Commercial managed agent services, including runtime, identity and tool access;
   availability and permissions must be checked for each component.
+- [Health Vietnam MCP](https://healthvietnam.com/mcp) - Zero-auth read-only
+  Model Context Protocol server providing 12 clinical-calculation,
+  quiz-methodology, and BHYT medical-facility lookup tools across 15 locales
+  with public Methodology Centers ([healthvietnam.com](https://healthvietnam.com/),
+  [GitHub](https://github.com/healthvietnam/healthvietnam.com); Zero-PHI,
+  educational reference only).
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) - An open
   protocol connecting AI applications to external tools and data sources.
 - [NVIDIA AI Factory Operations Agent](https://github.com/NVIDIA/AI-Factory-Operations-Agent) -
