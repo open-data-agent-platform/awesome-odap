@@ -5,6 +5,7 @@
   "engines": { "node": ">=22" },
   "scripts": {
     "test": "node --test",
+    "registry": "node tools/registry.mjs",
     "check:links": "node tools/check-links.mjs",
     "check": "npm test && npm run check:links"
   },

@@ -6,11 +6,13 @@
 >
 > 任何智能体，任何数据平台，治理皆可验证。
 
+**[ODAP Ecosystem Registry](registry/README.md) · ODAP 开放技术生态名录**
+
 This is the [ODAP](https://googlesql.com/odap) ecosystem guide. Use it to find
 tools and research for three questions about an agent's work: **Which definition
 did it use? Who authorized the action? What evidence remains afterward?**
 
-[Browse the ecosystem](#ecosystem-navigation) · [Compare capabilities](#evaluation-checklist) · [Read the Five Musts](https://googlesql.com/odap/manifesto)
+[Browse by category](#ecosystem-navigation) · [Submit a project](#contributing) · [Check evidence levels](registry/README.md#evidence-levels) · [Compare capabilities](#evaluation-checklist) · [Read the Five Musts](https://googlesql.com/odap/manifesto)
 
 The [ODAP Gateway](https://github.com/open-data-agent-platform/odap-gateway)
 is a maintainer-affiliated reference implementation in preview. Its
@@ -138,6 +140,21 @@ Answer + table + chart + confidence + audit trail
 
 ## Ecosystem Navigation
 
+Directory entries are **L1 Listed** by default. For a particular version and
+use case, consult the [public evidence records](registry/evidence.json) for
+L2 Reviewed, L3 Integrated, L4 Conformance Tested or L5 Independently Verified.
+These are evidence labels, not scores, certification or a vendor ranking.
+See the [registry rules and JSON export](registry/README.md) and the
+[retrospective review of merged contributions](registry/history.md).
+
+| Find | Categories |
+|---|---|
+| Data access | [Open tables](#open-table-formats) · [Query engines](#query-engines-and-lakehouse-execution) · [Domain data services](#domain-data-services) |
+| Meaning and context | [Metadata and semantics](#metadata-catalog-and-semantic-context) · [Memory and retrieval](#vector-memory-and-retrieval) |
+| Agents | [Protocols and runtimes](#agent-protocols-and-governed-runtimes) · [Orchestration](#agent-orchestration-and-ai-frameworks) · [Analytics and GenBI](#natural-language-analytics-and-genbi) |
+| Assurance | [Governance and quality](#governance-observability-and-quality) · [Evaluation and provenance](#evaluation-and-document-provenance) |
+| Implementations | [Reference products](#reference-products-and-implementations) |
+
 These are browsing categories within the existing architecture, not new ODAP
 requirements. Open-source projects, commercial services and draft specifications
 are identified separately; inclusion does not imply compatibility with Gateway.
@@ -223,6 +240,13 @@ effective tenant authorization, audit completeness or budget enforcement.
   Experimental Apache-2.0 blueprint for cluster operations, including read-only
   inspection and sandboxed command execution; not a semantic interchange format.
 
+## Domain Data Services
+
+Industry-specific APIs, datasets and MCP services belong here when they
+document a concrete data task, source, access conditions and update policy.
+Serving data over MCP does not make the service a protocol or governed runtime.
+See [how to nominate a service](CONTRIBUTING.md#inclusion-criteria).
+
 ## Agent Orchestration and AI Frameworks
 
 - [AutoGen](https://github.com/microsoft/autogen) - Historical multi-agent
@@ -249,9 +273,9 @@ search, RAG, and agent memory.
 similarity search.
 - [pgvector](https://github.com/pgvector/pgvector) - PostgreSQL extension for
 vector search.
-- [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) - MCP
-server that indexes Markdown notes and their wikilinks into one SQLite file
-as persistent graph memory for coding agents; MIT.
+- [sqlite-graph-memory](https://pypi.org/project/sqlite-graph-memory/) - Local
+  indexing and link traversal over Markdown notes for coding agents. The
+  original source repository was unavailable at the December 2026 review.
 
 ## Natural-Language Analytics and GenBI
 
@@ -409,15 +433,15 @@ schema?
 
 ## Contributing
 
-Pull requests are welcome. Please keep descriptions neutral and factual.
+Listing is free and open to competing tools. No ODAP implementation, membership,
+sponsorship, star or backlink is required. Choose one route:
 
-To add a project, include:
+- [Nominate a project](https://github.com/open-data-agent-platform/awesome-odap/issues/new?template=registry-listing.md) or submit a [one-entry pull request](CONTRIBUTING.md#entry-template).
+- [Submit evidence for a specific version](https://github.com/open-data-agent-platform/awesome-odap/issues/new?template=registry-evidence.md).
+- [Correct or challenge a listing](https://github.com/open-data-agent-platform/awesome-odap/issues/new?template=registry-correction.md).
 
-- Name
-- Link to official website or repository
-- One-sentence neutral description
-- Which ODAP layer it supports
-- License or commercial status when known
+Read the [review process](registry/README.md#review-and-corrections) before
+sharing public material. Never post credentials or private customer data.
 
 ## License
 
