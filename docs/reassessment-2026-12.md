@@ -1,5 +1,9 @@
 # December 2026 Reassessment Register / 重新评估登记
 
+**2026-12-24 update:** [Six-row v1.0 audit, new sources and unresolved clauses](score-review-2026-12.md).
+The queue below is the earlier snapshot. The audit assigns no reviewer or
+replacement score. Keep the generic cloud category out of current rankings.
+
 **As of / 截止:** 2026-12-12. **No new scores or accepted assessments. / 无新分数或获采纳评估。**
 
 This register turns the [ecosystem review](ecosystem-review-2026-12.md) into

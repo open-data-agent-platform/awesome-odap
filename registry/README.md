@@ -21,6 +21,10 @@ links, stars, sponsorship, membership or favorable assessments for placement.
 
 ## Evidence levels
 
+The table below is in effect. The [draft.2 evidence proposal](../docs/rubric-v2.0-draft.2.md#proposed-registry-evidence-rules)
+is open for review only. It does not change current submissions or grant any
+listing a higher level. [中文草案](../docs/rubric-v2.0-draft.2.md#中文修订内容)
+
 Each row adds to the previous one. L2-L5 apply only to one **release or commit,
 edition and claim**. A different release, hosted edition or deployment does
 not inherit the result. Multiple scopes can coexist without a product-wide rank.
