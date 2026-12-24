@@ -1,4 +1,5 @@
 # Changelog
+- 2026-12-24: [Removed sqlite-graph-memory](registry/history.md#sqlite-graph-memory) from the directory and registry export. The original source repository was unavailable; the package listing no longer carries L1 status.
 - 2026-12-24: [Audited the six historical v1.2 rows](docs/score-review-2026-12.md) under v1.0. Separated the July 4 reports from the later matrix, identified out-of-scale clause inputs and published source-specific follow-up questions. No replacement totals.
 - 2026-12-24: Opened [Five Musts, Rubric and registry evidence v2.0-draft.2](docs/rubric-v2.0-draft.2.md) for public review, with delivery checks and separate score and methodology issue templates. Not adopted; no registry promotions or changes to Gateway.
 - 2026-12-24: [Rechecked historical listing changes](registry/history.md) from #6, #9, #15 and #16 against the mainline commits and public documentation. Replaced the unavailable sqlite-graph-memory repository link with its PyPI page; the original #15 thread could not be verified.

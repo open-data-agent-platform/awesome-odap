@@ -273,9 +273,6 @@ search, RAG, and agent memory.
 similarity search.
 - [pgvector](https://github.com/pgvector/pgvector) - PostgreSQL extension for
 vector search.
-- [sqlite-graph-memory](https://pypi.org/project/sqlite-graph-memory/) - Local
-  indexing and link traversal over Markdown notes for coding agents. The
-  original source repository was unavailable at the December 2026 review.
 
 ## Natural-Language Analytics and GenBI
 

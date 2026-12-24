@@ -6,7 +6,8 @@
 
 The GitHub merged-PR list and the README commit history differ. Three merged
 threads were available, plus one additional listing commit referencing #15.
-This review covers their **six directory entries**, not all older resources.
+This review covers **six historical entries**: five remain listed and one
+was removed. It does not cover all older resources.
 It preserves the original decisions and records what a reader can check today.
 The registry maintainer is affiliated with ODAP and did not run any product,
 approve a specification or independently reproduce a claim.
@@ -15,7 +16,7 @@ approve a specification or independently reproduce a claim.
 |---|---|---|
 | [#6](https://github.com/open-data-agent-platform/awesome-odap/pull/6) | Retain Speakeasy MCP Gateway at L1 | Submitter disclosed directory outreach for Speakeasy. |
 | [#9](https://github.com/open-data-agent-platform/awesome-odap/pull/9) | Retain three context entries at L1; exclude design documents from levels | Maintainer-authored; not vendor submissions or endorsements. |
-| [#15 commit](https://github.com/open-data-agent-platform/awesome-odap/commit/489a46379d23d7d1157bc208db47f03be629aecd) | Correct the sqlite-graph-memory link and limit the description; L1 | PR discussion unavailable. Submitter affiliation is unknown. |
+| [#15 commit](https://github.com/open-data-agent-platform/awesome-odap/commit/489a46379d23d7d1157bc208db47f03be629aecd) | Removed sqlite-graph-memory; no registry level | PR discussion unavailable. Submitter affiliation is unknown. |
 | [#16](https://github.com/open-data-agent-platform/awesome-odap/pull/16) | Retain DOSI at L1 | Submitter disclosed employment at Datus. |
 
 ## Speakeasy MCP Gateway
@@ -46,15 +47,10 @@ inclusion in the same PR supplies no adoption or integration evidence.
 
 ## sqlite-graph-memory
 
-The [listing diff](https://github.com/open-data-agent-platform/awesome-odap/commit/489a46379d23d7d1157bc208db47f03be629aecd)
-establishes the earlier entry. GitHub returned 404 for PR #15 and the original
-repository on the review date. No inference about the reason or original
-disclosures follows. [PyPI release metadata](https://pypi.org/pypi/sqlite-graph-memory/0.3.12/json)
-identifies the original repository and MCP name. The MIT classifier is package
-metadata, not a license audit. Use the [package page](https://pypi.org/project/sqlite-graph-memory/)
-in **Vector Memory and Retrieval**, limit the claim to local note indexing and
-link traversal, and drop the single-file assumption. Restore a source link
-only after its public provenance is confirmed.
+Removed on 2026-12-24 from **Vector Memory and Retrieval** and the registry
+export. The original repository returned 404 during review. The package
+metadata could not establish a publicly accessible source repository, so
+the earlier decision to list the package at L1 is superseded.
 
 ## DOSI
 
