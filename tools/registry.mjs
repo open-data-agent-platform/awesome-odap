@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import { slug } from 'github-slugger';
 import { marked } from 'marked';
 
 function requireValue(condition, message) {
@@ -13,30 +14,66 @@ function https(value) {
   return url.href;
 }
 
+function reportIdentity(value) {
+  const url = new URL(https(value));
+  url.hash = '';
+  for (const key of [...url.searchParams.keys()]) {
+    if (/^(utm_.*|gclid|fbclid)$/i.test(key)) url.searchParams.delete(key);
+  }
+  url.searchParams.sort();
+  return url.href;
+}
+
+function listingTokens(markdown) {
+  const tokens = marked.lexer(markdown);
+  const boundary = (depth, name) => {
+    const match = (t) => t.type === 'heading' && t.depth === depth && t.text === name;
+    const matches = tokens.filter(match);
+    requireValue(matches.length === 1, 'Invalid registry boundary: ' + name);
+    return tokens.indexOf(matches[0]);
+  };
+  const nav = boundary(2, 'Ecosystem Navigation');
+  const start = boundary(2, 'Open Table Formats');
+  const end = boundary(3, 'Affiliation Disclosure');
+  requireValue(nav < start && start < end, 'Invalid registry boundary order');
+
+  // Use the navigation table as a second source for the expected section set.
+  const navigation = tokens.slice(nav + 1, start);
+  requireValue(!navigation.some((t) => t.type === 'heading'), 'Unexpected category before directory');
+  const tables = navigation.filter((t) => t.type === 'table');
+  requireValue(tables.length === 1 && tables[0].header.length === 2, 'Expected one category table');
+  const links = tables[0].rows.flatMap((row) => row[1].tokens)
+    .filter((t) => t.type === 'link').map((t) => t.href);
+  const remaining = new Set(links);
+  requireValue(remaining.size === links.length, 'Duplicate category link');
+  const listings = tokens.slice(start, end);
+  for (const t of listings) {
+    if (t.type !== 'heading') continue;
+    requireValue(t.depth === 2 && remaining.delete('#' + slug(t.text)),
+      'Unexpected or duplicate category: ' + t.text);
+  }
+  requireValue(!remaining.size, 'Missing directory category');
+  return listings;
+}
+
 // Only the first link of a directory list item identifies the entry. Links in
 // qualifications, nested bullets, report lists and prose are not projects.
 export function directory(markdown) {
   const entries = new Map();
   const names = new Map();
   let category;
-  let ended = false;
-  for (const token of marked.lexer(markdown)) {
-    if (token.type === 'heading') {
-      if (token.depth === 3 && token.text === 'Affiliation Disclosure') {
-        ended = true;
-        break;
-      }
-      if (token.depth === 2 && (category || token.text === 'Open Table Formats')) {
-        category = token.text;
-      }
-    }
-    if (!category || token.type !== 'list') continue;
+  for (const token of listingTokens(markdown)) {
+    if (token.type === 'heading') category = token.text;
+    if (token.type !== 'list') continue;
     for (const item of token.items) {
       const tokens = item.tokens[0].tokens;
       const markedAffiliation = tokens?.[0]?.text === '(maintainer-affiliated) ';
       const maintainerAffiliation = markedAffiliation ? 'disclosed' : 'not-marked';
       const link = tokens?.[markedAffiliation ? 1 : 0];
       requireValue(link?.type === 'link' && link.text.trim(), 'Missing entry link in ' + category);
+      // A wrapped separator can be parsed as a nested list by marked.
+      const offset = (markedAffiliation ? tokens[0].raw.length : 0) + link.raw.length;
+      requireValue(/^\s+-\s+\S/.test(item.text.slice(offset)), 'Missing entry description in ' + category);
       const url = https(link.href);
       const name = link.text.trim();
       const key = name.toLowerCase();
@@ -49,7 +86,7 @@ export function directory(markdown) {
       entries.set(url, entry);
     }
   }
-  requireValue(ended && entries.size, 'Missing registry section boundaries or entries');
+  requireValue(entries.size, 'Missing registry entries');
   return entries;
 }
 
@@ -90,6 +127,8 @@ function evidenceLevel(record) {
     return 'L2';
   }
   fields(integration, ['profile', 'code', 'run']);
+  requireValue(!/(?:^|[\s@:/#-])(?:latest|main|master|head|\*)$/i.test(integration.profile),
+    'Pin the integration profile revision');
   https(integration.code);
   https(integration.run);
   if (!Object.hasOwn(record, 'conformance')) {
@@ -98,7 +137,7 @@ function evidenceLevel(record) {
   }
   checkRun(conformance, ['suite', 'report']);
   https(conformance.suite);
-  const report = https(conformance.report);
+  const report = reportIdentity(conformance.report);
   if (!Object.hasOwn(record, 'independent')) return 'L4';
 
   checkRun(independent, ['verifier', 'affiliation', 'projectAffiliation', 'disclosure', 'report']);
@@ -109,7 +148,7 @@ function evidenceLevel(record) {
     identity(independent.affiliation) !== identity(independent.projectAffiliation),
     'Independent verifier must be separate from reviewer and project');
   requireValue(independent.passed === conformance.passed &&
-    https(independent.report).split('#')[0] !== report.split('#')[0],
+    reportIdentity(independent.report) !== report,
     'Provide a separate rerun report covering the same cases');
   return 'L5';
 }

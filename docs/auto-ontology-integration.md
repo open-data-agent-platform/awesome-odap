@@ -65,7 +65,7 @@ The following controls are recommendations for this optional design proposal; th
 
 1. **Default to unapproved.** New candidates start as `proposed`.
 2. **Require an owner.** Each approved definition has a named owner and version.
-3. **Record provenance.** Store the source (table, column, document), the extractor (rule or model and version), and a confidence score.
+3. **Record provenance.** Store the source (table, column, document) and the extractor (rule or model and version). If the extractor supplies a confidence score, record it with its source.
 4. **Audit all transitions.** Log who approved, rejected, or changed a definition, and when.
 5. **Block silent drift.** A re-run of extraction must produce a new candidate, not overwrite an approved definition.
 6. **Respect data policy.** Extractors must follow the same permission and PII rules as agents. Sample data used for extraction is subject to masking.

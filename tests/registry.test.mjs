@@ -8,6 +8,13 @@ const readme = `## Reports
 
 - [PDF](https://paper.example/)
 
+## Ecosystem Navigation
+
+| Find | Categories |
+|---|---|
+| Data | [Tables](#open-table-formats) |
+| Tools | [Products](#reference-products-and-implementations) |
+
 ## Open Table Formats
 
 - [Example](https://project.example/) - See [notes](https://project.example/docs).
@@ -61,6 +68,18 @@ test('invalid or ambiguous listings fail instead of dropping entries', () => {
   ]) assert.throws(() => registry(readme.replace(...change), []));
 });
 
+test('a misplaced boundary, unindexed category or empty description fails the export', () => {
+  for (const change of [
+    ['## Reference Products', '### Affiliation Disclosure\n\n## Reference Products'],
+    ['## Open Table Formats', '## Unlisted\n\n## Open Table Formats'],
+    ['## Reference Products', '## Unlisted\n\n- [Extra](https://extra.example) - Extra.\n\n## Reference Products'],
+    ['## Reference Products', '## Open Table Formats\n\n## Reference Products'],
+    ['[Tables](#open-table-formats)', '[Tables](#unknown)'],
+    [' - Same resource.', ''],
+    [' - Same resource.', ' -   ']
+  ]) assert.throws(() => registry(readme.replace(...change), []), /boundary|category|description/);
+});
+
 test('evidence applies only to the matching scope and version, never the whole listing', () => {
   const [one, other] = registry(readme, [
     record, { ...record, integration, scope: 'Second scope' },
@@ -75,6 +94,8 @@ test('rejects orphan, duplicate, unpinned, self-labeled or partial evidence', ()
   assert.throws(() => registry(readme, [record, record]), /Duplicate/);
   for (const patch of [
     { url: 'https://absent.example/' }, { level: 'L5' }, { version: 'latest' },
+    { integration: { ...integration, profile: 'latest' } },
+    { integration: { ...integration, profile: 'Governed Read@HEAD' } },
     { limits: ' ' }, { review: null }, { review: { ...record.review, date: '2026-02-30' } },
     { review: { ...record.review, decision: 'https://example.org/approval' } },
     { integration: { ...integration, code: 'file:///local' } },
@@ -93,8 +114,18 @@ test('both runs must finish cleanly with positive counts and no failures or skip
 test('independent evidence cannot reuse the author, organization or report', () => {
   for (const patch of [
     { verifier: '@reviewer' }, { affiliation: 'REVIEW TEAM' }, { affiliation: 'project' },
-    { report: conformance.report + '#rerun' }, { passed: 1 }, { disclosure: '' }
+    { report: conformance.report + '#rerun' }, { report: conformance.report + '?utm_source=test' },
+    { passed: 1 }, { disclosure: '' }
   ]) assert.throws(() => registry(readme, [{ ...complete, independent: { ...independent, ...patch } }]));
+});
+
+test('report identity ignores tracking and query ordering but preserves a distinct run ID', () => {
+  const run = (query) => registry(readme, [{
+    ...complete, conformance: { ...conformance, report: url + 'run?id=1&suite=a' },
+    independent: { ...independent, report: url + 'run?' + query }
+  }]);
+  assert.throws(() => run('suite=a&UTM_medium=post&id=1#copy'), /separate rerun/);
+  assert.equal(run('suite=a&id=2')[0].evidence[0].level, 'L5');
 });
 
 test('the checked-in registry builds with scoped evidence and both affiliated entries', () => {
