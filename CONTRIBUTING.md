@@ -16,6 +16,15 @@ one ODAP layer:
 - persistent memory
 - observability, lineage, quality, audit, policy, or cost controls
 
+Use [Domain Data Services](README.md#domain-data-services) for a specialized
+dataset or lookup service, even if accessed via MCP. Include a public source,
+coverage, access terms, refresh policy and known limitations in the submission.
+Keep reports and standard proposals separate from project listings.
+
+Listing is free. Sponsorship, membership, ODAP adoption, backlinks and stars
+are neither required nor rewarded. The same criteria apply to affiliated
+projects. See the [ODAP Ecosystem Registry](registry/README.md).
+
 ## Style
 
 - Use neutral descriptions.
@@ -28,9 +37,21 @@ one ODAP layer:
 
 ## Entry Template
 
+Check for an existing entry or PR first. For L1, edit only the appropriate
+directory section in the root README. Use one official HTTPS link, preferably
+human-readable documentation. Do not add tracking parameters or level badges.
+
 ```markdown
 - [Project Name](https://example.com/) - Neutral one-sentence description.
 ```
+
+In the PR body, identify the category, concrete data task, official source for
+the claim, edition, license or commercial terms (or unknown), limitations and
+your relationship to the project (including none). No separate Issue is
+required. Existing submissions can supply missing details in comments.
+
+For L2-L5, use the [evidence process](registry/README.md#evidence-levels) in
+a separate request. Applicants cannot award themselves a level.
 
 ## Not Accepted
 
