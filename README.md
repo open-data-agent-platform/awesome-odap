@@ -20,15 +20,15 @@ is a maintainer-affiliated reference implementation in preview. Its
 lets reviewers check exported evidence without running the Gateway. Inclusion in
 this list does not imply compatibility, certification or endorsement.
 
-<p align="center">
-  <img src="ODAP-Landscape-2026-v1.2.png" alt="Historical ODAP Landscape v1.2, July 2026 snapshot" width="820">
-</p>
+**Historical scores · July 2026:** the July 4 PDFs and the later
+[v1.2 matrix](ODAP-Landscape-2026-v1.2.png) use different dimensions. All six
+v1.2 totals add up, but the published clause evidence does not support a full
+recalculation. These are not current rankings. Read the [corrections, new
+sources and outstanding questions](docs/score-review-2026-12.md).
 
-**Historical snapshot:** the image above and the reports below retain their
-July 2026 assessments; they are not current rankings or certifications.
-See the [December evidence review](docs/ecosystem-review-2026-12.md),
-[reassessment register](docs/reassessment-2026-12.md) and
-[Rubric v2.0-draft.1](docs/rubric-v2.0-draft.md), which is **not adopted**.
+**Open for review:** [Five Musts, Rubric and registry evidence v2.0-draft.2](docs/rubric-v2.0-draft.2.md)
+is **not adopted**. It proposes checks at result delivery, including cache
+reuse after permissions change. [中文修订内容](docs/rubric-v2.0-draft.2.md#中文修订内容)
 
 ## Professional Reports
 
@@ -384,12 +384,15 @@ Published scoring baseline: [ODAP Scoring Rubric v1.0](RUBRIC.md), retained with
 an editorial notice about averaging and rounding limitations. Neither a score
 nor inclusion in this list is a production-readiness certificate.
 
-The [v2.0-draft.1 revision candidate](docs/rubric-v2.0-draft.md) separates critical
-control gates from maturity scores, adds explicit unassessed states and preserves
-the Five Musts. It is **not adopted** and changes no historical scores.
-See the [assessment record template](docs/assessment-record-template.md),
-[dated reassessment register](docs/reassessment-2026-12.md) and
-[executable arithmetic examples](tests/rubric-v2.test.mjs).
+For a historical correction, use the [v1.0 audit](docs/score-review-2026-12.md)
+and [reassessment register](docs/reassessment-2026-12.md). Do not apply either
+draft to an old total.
+
+For a methodology review, [draft.1](docs/rubric-v2.0-draft.md) separates
+critical controls from maturity scores. [Draft.2](docs/rubric-v2.0-draft.2.md)
+extends all five controls to result delivery. See the [assessment record](docs/assessment-record-template.md),
+[delivery supplement](docs/rubric-v2.0-draft.2.md#assessment-supplement) and
+[executable counterchecks](tests/rubric-v2-draft2.test.mjs).
 
 Use this checklist to evaluate whether a product belongs in the ODAP category.
 Questions are grouped by the Five Musts:

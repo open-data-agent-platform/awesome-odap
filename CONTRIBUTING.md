@@ -63,12 +63,18 @@ a separate request. Applicants cannot award themselves a level.
 ## Assessment and Normative Changes
 
 Keep ecosystem-list edits separate from score changes and normative adoption.
-Use the [assessment record template](docs/assessment-record-template.md) for
-clause-level evidence and disclose authorship, review scope and conflicts.
-Unknown or unavailable evidence is not proof that a capability is absent.
 
-[Rubric v2.0-draft.1](docs/rubric-v2.0-draft.md) is open for review, not an adopted
-standard. Publishing or merging draft documentation is not adoption. Do not
+- To correct a historical score, [read the audit](docs/score-review-2026-12.md)
+  and [challenge a v1.0 clause](https://github.com/open-data-agent-platform/awesome-odap/issues/new?template=score-challenge.md).
+  Do not use a v2 score sheet to reconstruct a v1.0 result.
+- To change the proposed Five Musts, Rubric or registry rules, [read draft.2](docs/rubric-v2.0-draft.2.md)
+  and [submit a counterexample or amendment](https://github.com/open-data-agent-platform/awesome-odap/issues/new?template=methodology-review.md).
+  For a candidate evaluation, use the [draft.1 record](docs/assessment-record-template.md)
+  and [draft.2 supplement](docs/rubric-v2.0-draft.2.md#assessment-supplement).
+  Disclose authorship, review scope and conflicts. Unknown or unavailable
+  evidence is not proof that a capability is absent.
+
+Publishing or merging draft documentation is not adoption. Do not
 rewrite historical scores, claim certification, assign reviewers without consent
 or infer upstream endorsement from a local test. The existing v1.0 challenge
 process remains available; its 14-day response commitment is not automatic

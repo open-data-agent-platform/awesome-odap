@@ -1,6 +1,16 @@
 # ODAP Scoring Rubric v1.0
 # ODAP 评分细则标准 v1.0
 
+> **2026-12-24:** [Corrections under v1.0](docs/score-review-2026-12.md)
+> distinguish allowed clause inputs (1, 3, 5) from rounded dimension scores.
+> [Five Musts, Rubric and registry evidence v2.0-draft.2](docs/rubric-v2.0-draft.2.md)
+> is a separate public proposal, not adopted or applied to historical scores.
+>
+> **历史纠错与草案分开处理：** [复核结果](docs/score-review-2026-12.md#中文结论)
+> 按 v1.0 计算，条款仅限 1、3、5，维度取整可以出现 2、4。
+> [五个必须、评分细则与名录证据修订草案](docs/rubric-v2.0-draft.2.md#中文修订内容)
+> 尚未生效，不追溯改分。
+
 > **2026-12-12 editorial notice:** The v1.0 text below is retained as the published
 > baseline for historical assessments. Its averaging/rounding rules can mask
 > missing critical controls and give a dimension 5 when a clause is only 3;

@@ -2,6 +2,14 @@
 
 This landscape maps the ODAP category by functional layer.
 
+## Score corrections: December 2026
+
+Read the [six-row reconciliation, clause errors and fresh evidence](score-review-2026-12.md)
+before citing a number. The July 4 PDFs and the later v1.2 matrix use different
+dimensions. All six v1.2 sums match, but no full score can be reconstructed
+from valid published v1.0 clause inputs in the reviewed records. Do not use
+the table below as a current ranking. The aggregate cloud category is historical only.
+
 ## Professional Reports
 
 - [ODAP Landscape 2026 English Report](../reports/ODAP_Landscape_2026_English_Report.pdf)
@@ -12,7 +20,7 @@ This landscape maps the ODAP category by functional layer.
 
 Landscape scoring is governed by the [ODAP Scoring Rubric v1.0](../RUBRIC.md).
 Challenge any score via a
-[GitHub issue](https://github.com/open-data-agent-platform/awesome-odap/issues)
+[score challenge](https://github.com/open-data-agent-platform/awesome-odap/issues/new?template=score-challenge.md)
 with public evidence and the relevant clause ID.
 
 ## Landscape v1.2 — July 2026

@@ -52,6 +52,8 @@ but it is broader than any one of them.
   provenance and review controls
 
 The [Five Musts](https://googlesql.com/odap/manifesto) remain the principles.
-The [v2.0-draft.1 assessment proposal](rubric-v2.0-draft.md) clarifies scope,
-evidence and critical controls but is not an adopted replacement for Rubric v1.0.
+The [first rubric draft](rubric-v2.0-draft.md) describes assessment scope,
+evidence and critical controls. The [proposed Five Musts in draft.2](rubric-v2.0-draft.2.md#five-musts-proposed-requirements)
+also ask whether an action authorized at dispatch remains authorized when the
+result is released. Neither draft replaces the published principles or v1.0.
 

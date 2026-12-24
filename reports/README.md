@@ -5,14 +5,16 @@ GoogleSQL.com for the Open Data Agent Platform category.
 
 ## Version and Review Status
 
-These are **historical July 2026 publications**: Whitepaper v1.0 and Landscape
-v1.2. Their original PDF contents and scores are preserved, not refreshed to
+These are **historical July 2026 publications**: Whitepaper v1.0 and the
+July 4 Landscape reports. Their five-row matrix is not the six-row v1.2 image.
+See the [score corrections and source comparison](../docs/score-review-2026-12.md).
+Their original PDF contents and scores are preserved, not refreshed to
 reflect today's products. Downloading or citing them is not a current assessment,
 independent certification or production-readiness claim.
 
 For current context, use the [December ecosystem review](../docs/ecosystem-review-2026-12.md)
 and [reassessment register](../docs/reassessment-2026-12.md). The
-[Rubric v2.0-draft.1 proposal](../docs/rubric-v2.0-draft.md) is **not adopted**
+[Rubric v2.0-draft.2 proposal](../docs/rubric-v2.0-draft.2.md) is **not adopted**
 and does not replace the historical scores. New accepted assessments must be
 published separately with their scope, evidence and review decision.
 
