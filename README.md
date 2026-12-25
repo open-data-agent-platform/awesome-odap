@@ -231,6 +231,7 @@ effective tenant authorization, audit completeness or budget enforcement.
 
 - [A2A Protocol](https://a2a-protocol.org/) - An open protocol for communication
   and collaboration between agents built on different frameworks.
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Open-source MIT local-first Python runtime enforcing tool containment, approval gates, and spend limits for autonomous AI agents.
 - [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) -
   Commercial managed agent services, including runtime, identity and tool access;
   availability and permissions must be checked for each component.
