@@ -1,6 +1,8 @@
 # Awesome ODAP
 
-> **ODAP — The Open Governance Protocol for Enterprise AI Agents.**
+> **ODAP — The Open Semantic Governance Protocol for Enterprise AI Agents.**
+>
+> **ODAP：面向企业 AI 智能体的开放语义治理协议。**
 >
 > **Any Agent. Any Data Platform. Verifiable Governance.**
 >

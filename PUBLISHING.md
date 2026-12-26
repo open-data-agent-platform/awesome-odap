@@ -16,7 +16,7 @@ open-data-agent-platform/awesome-odap
 Recommended description:
 
 ```text
-Awesome ODAP: tools, research and evidence for the open governance protocol for enterprise AI agents. Explore semantic layers, approvals, audit trails and cost controls.
+Awesome ODAP: tools, research and evidence for the open semantic governance protocol for enterprise AI agents. Explore semantic layers, approvals, audit trails and cost controls.
 ```
 
 Recommended topics:
