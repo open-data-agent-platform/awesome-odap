@@ -284,6 +284,9 @@ vector search.
 - [BigQuery Conversational Analytics](https://cloud.google.com/blog/products/data-analytics/conversational-analytics-in-bigquery-now-ga)
   - Commercial Google Cloud data-agent service for natural-language analytics;
   distinct from Looker and from previews for other database products.
+- [COSMO DataMind](https://github.com/cosmoplat-opensource/cosmo-datamind) -
+  Open-source workbench that builds an ontology from relational databases, answers
+  questions with registered metric definitions, and shows the SQL behind each answer.
 - [Databricks Genie Agents](https://www.databricks.com/product/genie/agents) -
 Conversational analytics agents for business users on the Databricks
 platform.
