@@ -9,6 +9,7 @@ const read = (name) => fs.readFileSync(new URL(name, root), 'utf8').replace(/\r\
 const digest = (value) => createHash('sha256').update(value).digest('hex');
 const fixture = JSON.parse(read('tests/fixtures/historical-baseline.json'));
 const draft = read('docs/rubric-v2.0-draft.md');
+const chineseDraft = read('docs/rubric-v2.0-draft.zh-CN.md');
 const template = read('docs/assessment-record-template.md');
 
 function between(text, start, end) {
@@ -25,14 +26,14 @@ function rowIds(text, expression) {
 test('candidate version and non-adoption state are explicit', () => {
   assert(draft.includes(`v${RUBRIC_VERSION}`));
   assert(draft.includes('NOT ADOPTED'));
-  assert(draft.includes('尚未生效'));
+  assert(chineseDraft.includes('尚未生效'));
   assert(read('README.md').includes('**not adopted**'));
   assert(read('RUBRIC.md').includes('That proposal is not adopted'));
 });
 
 test('English and Chinese clause matrices match the calculator exactly', () => {
   const english = between(draft, '## Maturity Anchors', '## Calculation and Candidate Outcome');
-  const chinese = between(draft, '## 中文：二十条成熟度锚点', '## 中文：算法与迁移');
+  const chinese = between(chineseDraft, '## 二十条成熟度锚点', '## 算法与迁移');
   const pattern = /^\| ([OSGAC]\d\.\d) \|/gm;
   assert.deepEqual(rowIds(english, pattern), CLAUSES);
   assert.deepEqual(rowIds(chinese, pattern), CLAUSES);
@@ -40,7 +41,7 @@ test('English and Chinese clause matrices match the calculator exactly', () => {
 
 test('English and Chinese gate matrices match the calculator exactly', () => {
   const english = between(draft, '## Critical Control Gates', '## Maturity Anchors');
-  const chinese = between(draft, '## 中文：关键控制门槛', '## 中文：二十条成熟度锚点');
+  const chinese = between(chineseDraft, '## 关键控制门槛', '## 二十条成熟度锚点');
   const pattern = /^\| ([OSGAC]-GATE) \|/gm;
   assert.deepEqual(rowIds(english, pattern), GATES);
   assert.deepEqual(rowIds(chinese, pattern), GATES);
@@ -70,7 +71,16 @@ test('memory is optional and absent from the required-capability list', () => {
 });
 
 test('v1.0 normative body is unchanged after the editorial notice', () => {
-  assert.equal(digest(between(read('RUBRIC.md'), '**Status:**')), fixture.rubricV1Body);
+  // Rebuild the original bilingual body in its published order, including both separators.
+  const english = between(read('RUBRIC.md'), '**Status:**');
+  const chinese = between(read('RUBRIC.zh-CN.md'), '# 中文版');
+  const footer = '\n---\n\n*ODAP Scoring Rubric';
+  const boundary = english.lastIndexOf(footer);
+  assert(boundary > 0);
+  assert(chinese.includes('\n---\n\n*ODAP 评分细则'));
+  const original = english.slice(0, boundary) + '\n---\n---\n\n' +
+    chinese.slice(0, chinese.lastIndexOf('\n---\n')) + english.slice(boundary);
+  assert.equal(digest(original), fixture.rubricV1Body);
 });
 
 test('the entire dated Landscape assessment section is unchanged', () => {
@@ -91,4 +101,27 @@ test('the reassessment register does not imply assigned reviewers or accepted sc
   assert(register.includes('unassigned reviewer, no agreed date'));
   assert(register.includes('not adopted'));
   assert(register.includes('Agent-first cloud platforms'));
+});
+
+test('English and Chinese editions link to each other without mixing prose', () => {
+  for (const file of [
+    'README.md',
+    'RUBRIC.md',
+    'docs/assessment-record-template.md',
+    'docs/reassessment-2026-12.md',
+    'docs/rubric-v2.0-draft.2.md',
+    'docs/rubric-v2.0-draft.md',
+    'docs/score-review-2026-12.md',
+    'registry/README.md'
+  ]) {
+    const name = file.split('/').at(-1);
+    const zh = read(file.replace(/\.md$/, '.zh-CN.md'));
+    assert.doesNotMatch(read(file), /\p{Script=Han}/u, file);
+    assert.match(zh, /\p{Script=Han}/u, file);
+    assert(read(file).includes('(' + name.replace(/\.md$/, '.zh-CN.md') + ')'), file);
+    assert(zh.includes('(' + name + ')'), file);
+  }
+  const chinese = read('docs/assessment-record-template.zh-CN.md');
+  assert.deepEqual(rowIds(chinese, /^\| ([OSGAC]\d\.\d) \| NE \|/gm), CLAUSES);
+  assert.deepEqual(rowIds(chinese, /^\| ([OSGAC]-GATE) \| NE \|/gm), GATES);
 });

@@ -1,10 +1,12 @@
-# December 2026 Reassessment Register / 重新评估登记
+# December 2026 Reassessment Register
+
+[Simplified Chinese](reassessment-2026-12.zh-CN.md)
 
 **2026-12-24 update:** [Six-row v1.0 audit, new sources and unresolved clauses](score-review-2026-12.md).
 The queue below is the earlier snapshot. The audit assigns no reviewer or
 replacement score. Keep the generic cloud category out of current rankings.
 
-**As of / 截止:** 2026-12-12. **No new scores or accepted assessments. / 无新分数或获采纳评估。**
+**As of:** 2026-12-12. **No new scores or accepted assessments.**
 
 This register turns the [ecosystem review](ecosystem-review-2026-12.md) into
 clause-specific evidence questions. It does not replace the
@@ -53,18 +55,3 @@ coverage or claims that a vendor has agreed to participate.
    challenge process for v1.0 corrections; await explicit adoption for v2 decisions.
 5. Publish an accepted, dated assessment only after the applicable process is
    complete. Link the predecessor rather than overwriting it or its reports.
-
-## 中文说明
-
-本登记已把历史六类条目拆成具体证据问题，但没有开始正式评分，也没有新增、上调或下调
-任何分数。所有复核人均未指定、日期未约定、替代分数未获采纳。公开主张只能标为文档
-证据，不得代替同范围的实测与非作者复核；没找到证据不等于产品没有能力。
-
-优先重评 Databricks、Google 和 Starburst；Acceldata、TiDB 先补齐当前产品范围与一手
-证据。“Agent-first cloud platforms”下一版应拆成具名产品或只保留定性分类，历史行
-不删除。AWS、Snowflake、Fabric 等是待建立记录的候选，不是新增排名。Cube、DataHub、
-OpenMetadata/Collate、dbt/MetricFlow 等组件先做能力记录，不能单凭组件功能推定全栈资格。
-
-规范未生效前，v2 候选记录不得当作正式 ODAP 评分；v1.0 旧结论可以按既有挑战流程
-单独纠错。保留原评估、PDF、图片及其日期，正式新记录另列规范版本与证据范围。
-ODAP Gateway 的作者测试、样例数量和生态集成检查同样不构成独立验收或评分。

@@ -1,7 +1,9 @@
 # Landscape scoring corrections | 2026-12-24
 
+[Simplified Chinese](score-review-2026-12.zh-CN.md)
+
 **Editorial audit under [Rubric v1.0](../RUBRIC.md), not a new ranking.**
-[中文结论](#中文结论) · [December evidence](#new-evidence-and-open-questions) ·
+[December evidence](#new-evidence-and-open-questions) ·
 [Challenge a score](https://github.com/open-data-agent-platform/awesome-odap/issues/new?template=score-challenge.md)
 
 All six published v1.2 totals add up. None of the six totals can be independently
@@ -107,12 +109,3 @@ Use [the public challenge process](../RUBRIC.md#challenge-process) for a numeric
 replacement. Link the earlier score, new anchors, primary sources, conflicting
 evidence and a decision. The 14 days are a response commitment, not automatic
 approval. The [open review queue](reassessment-2026-12.md) remains separate.
-
-## 中文结论
-
-7 月 4 日中英文 PDF 是五行方向性矩阵，列中包含多智能体流水线，没有独立成本维度。
-后来的 v1.2 是六行矩阵，两者不能按列换算。六行总分加总无误，但现有公开材料
-不足以按 v1.0 的二十条款完整复算任何一行。Databricks 的 C5.4 和 TiDB Cloud 的
-七项条款超出 1、3、5 锚点。TiDB Cloud 仅开放维度可复算为 3 分，其余不得插值。
-泛化云平台只保留历史记录，不再作为单一厂商排名。新资料和待验证项见上表。
-本次纠正引用、计算依据和适用范围，不用新资料倒推旧分数，不授予认证。

@@ -74,7 +74,9 @@ function rows(text, heading) {
 test('public proposal covers five Musts, matching gates and all current registry levels', () => {
   const draft = doc('docs/rubric-v2.0-draft.2.md');
   assert(draft.includes('v' + RUBRIC_VERSION));
-  assert(draft.includes('NOT ADOPTED') && draft.includes('尚未生效'));
+  const chinese = doc('docs/rubric-v2.0-draft.2.zh-CN.md');
+  assert(draft.includes('NOT ADOPTED'));
+  assert(chinese.includes('v' + RUBRIC_VERSION) && chinese.includes('尚未生效'));
   const first = ([name]) => name;
   assert.deepEqual(rows(draft, 'Must').map(first), Object.keys(DIMENSIONS));
   const amendments = rows(draft, 'Gate');
