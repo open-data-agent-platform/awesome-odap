@@ -1,14 +1,12 @@
 # Awesome ODAP
 
+[Simplified Chinese](README.zh-CN.md)
+
 > **ODAP — The Open Semantic Governance Protocol for Enterprise AI Agents.**
 >
-> **ODAP：面向企业 AI 智能体的开放语义治理协议。**
->
 > **Any Agent. Any Data Platform. Verifiable Governance.**
->
-> 任何智能体，任何数据平台，治理皆可验证。
 
-**[ODAP Ecosystem Registry](registry/README.md) · ODAP 开放技术生态名录**
+**[ODAP Ecosystem Registry](registry/README.md)**
 
 This is the [ODAP](https://googlesql.com/odap) ecosystem guide. Use it to find
 tools and research for three questions about an agent's work: **Which definition
@@ -30,7 +28,7 @@ sources and outstanding questions](docs/score-review-2026-12.md).
 
 **Open for review:** [Five Musts, Rubric and registry evidence v2.0-draft.2](docs/rubric-v2.0-draft.2.md)
 is **not adopted**. It proposes checks at result delivery, including cache
-reuse after permissions change. [中文修订内容](docs/rubric-v2.0-draft.2.md#中文修订内容)
+reuse after permissions change.
 
 ## Professional Reports
 
